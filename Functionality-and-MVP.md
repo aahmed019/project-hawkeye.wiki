@@ -13,8 +13,11 @@
 * Users can add search results to a workspace
 * Users can comment on workspace
 
-## 6. Sharing workspaces
+## 6. Comments
+* Users can comment on workspaces
+
+## 7. Sharing workspaces
 * Workspaces can be public or password protected
 * Workspaces can be shared via a generated link
 
-## 7. Production README
+## 8. Production README
