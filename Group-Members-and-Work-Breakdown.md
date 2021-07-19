@@ -1,6 +1,12 @@
 # Group Members & Work Breakdown
 
-Ali Ahmed, Vincent Ahn, Jack Liu, Sohrob Ibrahimi
+Frontend Lead: Sohrob Ibrahimi
+
+Backend Lead: Vincent Ahn
+
+Project Lead: Ali Ahmed
+
+Flex: Jack Liu
 
 ### Sunday
 
