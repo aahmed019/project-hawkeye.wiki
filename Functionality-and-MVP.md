@@ -6,7 +6,7 @@
 * Signed in users can sign out
 ## 3.  Splash Page
 * Users are brought to a splash page when logged in
-* Navigation bar at the top that allows user to return to the root page, login, or sign up
+* Navigation bar at the top that allows user to return to the root, login, or sign up page
 * Splash page presents steps on how to use Project Hawkeye
 ## 4. Search
 * Users can search for tweets from a specific user 
