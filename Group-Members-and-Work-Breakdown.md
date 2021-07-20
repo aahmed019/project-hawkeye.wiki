@@ -24,9 +24,10 @@ Flex: Jack Liu
 
 ### Tuesday
 
-* Frontend for workspaces - Sohrob
+* Frontend for Auth - Sohrob
 * Frontend for splash page - Jack
-* Expanding tweet search - Ali & Vincent
+* Loading page for tweets - Vincent
+* Creating Workspace backend - Ali
 
 ### Wednesday
 
