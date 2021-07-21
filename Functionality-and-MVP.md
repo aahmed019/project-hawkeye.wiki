@@ -14,15 +14,19 @@
 
 ## 5. Workspaces
 * Users can create, update and delete workspaces
-* Users can add or remove tweets to a workspace
+* Users can add or remove folders to a workspace
 * Users can have multiple workspaces
 
-## 6. Comments
+## 6. Folders
+* Users can create, update and delete folders
+* Users can add or remove tweets to a folder
+* Users can have multiple folders in their workspaces
+
+## 7. Comments
 * Users can create, update, and delete comments on a workspace
 
-
-## 7. Sharing workspaces
+## 8. Sharing workspaces
 * Workspaces can be public or password protected
 * Workspaces can be shared via a generated link
 
-## 8. Production README
+## 9. Production README
