@@ -31,14 +31,14 @@ Flex: Jack Liu
 
 ### Wednesday
 
-* Frontend for workspaces - Sohrob
-* Styling query results for Tweets - Jack
-* Expanding tweet search to filters - Ali & Vincent
+* Frontend for workspaces (search and tweets) - Sohrob
+* Frontend for workspaces (sidebar and instructions) - Jack
+* Comments CRUD - Ali 
+* Workspace functionality on the frontend - Vincent
 
 ### Thursday
 
 * Add functionality to save query searches to workspaces
-* comments CRUD on search results
 * sharing functionality
 
 ### Friday
