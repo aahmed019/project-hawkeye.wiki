@@ -13,7 +13,7 @@
 * Users can apply keyword filters to only return tweets that match filters
 
 ## 5. Workspaces
-* Users can create, update, and delete workspaces
+* Users can create, and delete workspaces
 * Users can add or remove tweets to a workspace
 * Users can have multiple workspaces
 
